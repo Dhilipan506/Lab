@@ -1,0 +1,81 @@
+Automaton Simulator, v1.0
+turing {
+	alphabet {abcd*_}
+	state {
+		initial {yes}
+		coord {94 206}
+	}
+	state {
+		coord {531 178}
+	}
+	state {
+		coord {714 175}
+	}
+	state {
+		coord {566 502}
+	}
+	state {
+		final {yes}
+		coord {108 640}
+	}
+	state {
+		coord {302 197}
+	}
+	edge 0 5 {
+		transits {a}
+		offset {0.5235987755982988}
+		direction {R}
+		output {_}
+	}
+	edge 5 1 {
+		transits {*}
+		offset {0.5235987755982988}
+		direction {R}
+	}
+	edge 1 2 {
+		transits {_}
+		offset {0.5235987755982988}
+		direction {L}
+		output {a}
+	}
+	edge 2 3 {
+		transits {*}
+		offset {0.5235987755982988}
+		direction {L}
+	}
+	edge 3 0 {
+		transits {_}
+		offset {0.5235987755982988}
+		direction {R}
+		output {_}
+	}
+	edge 0 4 {
+		transits {*}
+		offset {-0.1924007462132422}
+		direction {R}
+	}
+	edge 5 5 {
+		transits {a}
+		offset {1.6929914974862517}
+		direction {R}
+		output {a}
+	}
+	edge 1 1 {
+		transits {a}
+		offset {1.6475682180646747}
+		direction {R}
+		output {a}
+	}
+	edge 2 2 {
+		transits {a}
+		offset {1.3481353861585317}
+		direction {L}
+		output {a}
+	}
+	edge 3 3 {
+		transits {a}
+		offset {1.7792615451748846}
+		direction {L}
+		output {a}
+	}
+}
