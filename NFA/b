@@ -1,0 +1,13 @@
+Automaton Simulator, v1.0
+nfa {
+	alphabet {abcd*@}
+	state {
+		initial {yes}
+		final {yes}
+		coord {323 287}
+	}
+	edge 0 0 {
+		transits {b}
+		offset {2.356194490192345}
+	}
+}
